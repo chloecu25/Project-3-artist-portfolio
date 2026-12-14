@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography | Chloe's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>CHLOE'S PORTFOLIO</h1>
+    <p>A collection of things i've made</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="artwork.html">Artwork</a>
+    <a href="photography.html">Photography</a>
+    <a href="video.html">Video</a>
+    <a href="about.html">About</a>
+</nav>
+
+<main class="photography-page">
+
+   <!-- Interacive particle P5.JS background-->
+<div id="film-particles"></div>
+
+    <section class="photo-intro">
+        <p class="small-title">Moments Captured on Film.</p>
+        <h2>Photography</h2>
+    </section>
+
+    
+<!-- film strip -->
+<section class="film-gallery">
+
+    <div class="film-label">
+        <span>35 mm
+    </div>
+
+    <div class="film-reel">
+        <div class="film-strip">
+
+            <div class="film-frame">
+                <span class="frame-number">01</span>
+                <img src="assets/assets/photos/photo4.jpeg" alt="Photograph one">
+                <p>Samantha's Graduation</p>
+            </div>
+
+            <div class="film-frame">
+                <span class="frame-number">02</span>
+                <img src="assets/assets/photos/fascination2.jpg" alt="Photograph two">
+                <p>Fascination</p>
+            </div>
+
+            <div class="film-frame">
+                <span class="frame-number">03</span>
+                <img src="assets/assets/photos/obscura7.jpg" alt="Photograph three">
+                <p>Camera Obscura</p>
+            </div>
+
+            <div class="film-frame">
+                <span class="frame-number">04</span>
+                <img src="assets/assets/photos/photography.jpeg" alt="Photograph four">
+                <p>Horse on Film</p>
+            </div>
+
+            <div class="film-frame">
+                <span class="frame-number">05</span>
+                <img src="assets/assets/photos/photo6.jpeg" alt="Photograph five">
+                <p>Meditation</p>
+            </div>
+
+            <div class="film-frame">
+                <span class="frame-number">06</span>
+                <img src="assets/assets/photos/photo1.jpeg" alt="Photograph six">
+                <p>Monarch</p>
+            </div>
+
+            <div class="film-frame">
+                <span class="frame-number">07</span>
+                <img src="assets/assets/photos/photo3.jpeg" alt="Photograph seven">
+                <p>On the Bay</p>
+            </div>
+
+             <div class="film-frame">
+                <span class="frame-number">08</span>
+                <img src="assets/assets/photos/photo5.jpeg" alt="Photograph eight">
+                <p>Graduation on the Beach</p>
+            </div>
+
+        </div>
+    </div>
+
+    <p class="film-instruction">
+        Click film to zoom.
+    </p>
+
+</section>
+
+</main>
+
+<!-- fullscreen photos when pressed-->
+<div class="photo-lightbox" id="photo-lightbox">
+
+    <button id="photo-close" aria-label="Close photo">
+        &times;
+    </button>
+
+    <img id="expanded-photo" src="" alt="Expanded photograph">
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+<script src="sketch.js"></script>
+<script src="photography.js"></script>
+
+</body>
+</html>

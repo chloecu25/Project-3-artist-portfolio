@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video | Chloe's Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>CHLOE'S PORTFOLIO</h1>
+    <p>A collection of things i've made</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="artwork.html">Artwork</a>
+    <a href="photography.html">Photography</a>
+      <a href="video.html">Video</a>
+      <a href="about.html">About</a>
+</nav>
+
+<main class="video-page">
+<div class="video-background"></div>
+
+    <section class="video-intro">
+        <p class="small-title">A variety of moving images I've made.</p>
+        <h2>The Video Archive</h2>
+    
+        </p>
+    </section>
+
+    <!-- general tv-->
+    <section class="tv-gallery">
+
+        <div class="tv-set">
+
+            <!-- TV screen -->
+            <div class="tv-screen-frame">
+
+                <div class="tv-screen">
+
+                    <video
+                        id="portfolio-video"
+                        controls playsinline
+                        preload="metadata">
+                        <source src="assets/assets/Videos/video3.mp4"
+                          type="video/mp4">
+                    </video>
+
+                    <div class="screen-overlay"></div>
+
+                </div>
+
+                <div class="tv-screen-bottom">
+                    <span>Playback</span>
+                    <span class="tv-light"></span>
+                </div>
+
+            </div>
+
+            <!--TV Controls-->
+            <div class="tv-side-panel">
+
+                <div class="tv-label">
+                    Flip Channels
+                </div>
+
+                <div class="tv-knobs">
+                    <div class="tv-knob"></div>
+                    <div class="tv-knob"></div>
+                </div>
+
+                <div class="tv-speaker">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Video Info-->
+        <div class="video-information">
+
+            <div class="video-counter">
+                <span id="video-number">01</span>
+                <span class="counter-divider">/</span>
+                <span id="video-total">03</span>
+            </div>
+
+            <div class="video-title-area">
+                <p class="now-playing">Now Playing:</p>
+                <h3 id="video-title">Video One</h3>
+            </div>
+
+        </div>
+
+        <!--Clickable Arrows-->
+        <div class="video-navigation">
+
+            <button id="previous-video" class="video-button">BACK</button>
+    
+            <p>Flip through each video!</p>
+
+              <button id="next-video" class="video-button">NEXT</button>
+            </button>
+
+        </div>
+
+        <p class="tv-footer">
+            THANK YOU FOR WATCHING!
+        </p>
+
+    </section>
+
+</main>
+
+<script src="video.js"></script>
+
+</body>
+</html>

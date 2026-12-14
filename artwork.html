@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artwork | Chloe's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CHLOE'S PORTFOLIO</h1>
+        <p>A collection of things i've made</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="artwork.html">Artwork</a>
+        <a href="photography.html">Photography</a>
+        <a href="video.html">Video</a>
+        <a href="about.html">About</a>
+    </nav>
+    <main class="artbook">
+        <div class="book-heading">
+            <p>My Journal</p>
+            <h2>Artworks</h2>
+        </div>
+        
+     <div class="book-stage" id="book-stage">
+
+      <!-- Spread 1 -->
+      <div class="book-spread active">
+
+        <!-- Left page -->
+        <section class="book-page">
+
+            <div class="art-entry">
+                <img src="assets/assets/art/weld.jpg"
+                     alt="The Dancing Plague">
+
+                <div class="sticky-note">
+                    <h3>01 — The Dancing Plague</h3>
+                    <p>An abstract welded sculpture made of steel rods. This piece is inspired from the Dancing Plague of 1518. I took various abstract forms disected from the Dancing Plague and combined them into one fluid piece. In this work, I wanted to depict movement and incorporate shapes assosiacted with dancing and death.</p>
+                </div>
+            </div>
+
+            <div class="art-entry">
+                <img src="assets/assets/art/procrastination.JPG"
+                     alt="Procrastination">
+
+                <div class="sticky-note pink-note">
+                    <h3>02 — Procrastination</h3>
+                    <p>The materials include wood, steel rods, and a foam head. This work focuses on the craft of carving. At the bottom sits a wooden carved book and anchor with a steel rod plunging through the book and a head being pulled down by the steel rod.</p>
+                </div>
+            </div>
+
+            <span class="page-number">01</span>
+        </section>
+
+        <!-- Right Page -->
+        <section class="book-page">
+
+            <div class="art-entry">
+                <img src="assets/assets/art/Subjective Perspective Drawing.jpg"
+                     alt="Subjective Perspective">
+
+                <div class="sticky-note green-note">
+                    <h3>03 — Ascension</h3>
+                    <p>This is a 2D work that focuses on Subjective Perspective and blending a realistic element with a surrealist element.</p>
+                </div>
+            </div>
+
+            <div class="art-entry">
+                <img src="assets/assets/art/flora.jpg"
+                     alt="Flora">
+
+                <div class="sticky-note">
+                    <h3>04 — Flora</h3>
+                    <p>This is a 2D drawing that focuses on continuation. The focal point is meant to be centered in the largest flower. For continuation, I followed the floral pattern up the vine, and I included radiowave-like lines in the background that varied in length that continues off the page.</p>
+                </div>
+            </div>
+
+            <span class="page-number">02</span>
+        </section>
+
+    </div>
+    
+    <!-- Spread 2 -->
+    <div class="book-spread">
+
+        <section class="book-page">
+
+            <div class="art-entry">
+                <img src="assets/assets/art/goblin.jpeg"
+                     alt="Artwork five">
+
+                <div class="sticky-note pink-note">
+                    <h3>05 — Goblin</h3>
+                    <p>A piece of a group project. This work is made of clay and molded to represent a goblin.</p>
+                </div>
+            </div>
+
+            <span class="page-number">03</span>
+
+        </section>
+
+     <section class="book-page">
+
+            <div class="art-entry">
+                <img src="assets/assets/art/musicboxrenders.png"
+                     alt="Artwork six">
+
+                        <div class="sticky-note green-note">
+                    <h3>06 — Childhood Lost Object</h3>
+                    <p>These are a variety of renders of a 3D modeled music box. The prompt was to 3D model a object lost during childhood. It's supposed to convey hazy memories. </p>
+                </div>
+            </div>
+
+            <span class="page-number">04</span>
+
+        </section>
+
+    </div>
+</div>
+<!-- lightobx -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="close-lightbox"
+            aria-label="Close artwork viewer">
+        &times;
+    </button>
+
+    <img id="lightbox-image" src="" alt="Enlarged artwork">
+</div>
+
+  <!-- controls for the book -->
+
+<div class="book-controls">
+
+    <button id="prev-page" disabled> Back</button>
+
+    <span id="spread-count">Spread 1 of 2</span>
+
+    <button id="next-page">Next</button>
+
+</div>
+
+</main>
+
+<script src="artwork.js"></script>
+</body>
+</html>
